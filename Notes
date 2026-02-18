@@ -1,0 +1,23 @@
+
+
+Deploying PHP Guestbook application with Redis
+
+Guestbook application with Redis using Kubeadm  
+
+Build and deploy a simple, multi-tier web application using kubeadm cluster and containerd which must consist of the below components.
+
+1.A single-instance Redis Leader to store guestbook entries and multiple Redis Followers
+2.Multiple web frontend instances
+
+
+Ref: https://kubernetes.io/docs/tutorials/stateless-application/guestbook/
+
+Hint:
+
+1.Start up a Redis leader.
+2.Start up two Redis followers.
+3.Start up the guestbook frontend.
+4.Expose and view the Frontend Service (Use Kubernetes NodePort Service)
+
+
+https://kubernetes.io/docs/tutorials/stateless-application/guestbook/
